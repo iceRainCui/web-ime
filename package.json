@@ -3,10 +3,10 @@
   "type": "module",
   "version": "1.2.3",
   "description": "A simple browser tool to use Chinese Pinyin Input Method (IME).",
-  "author": "nieyuyao <nieyuyao0826@hotmail.com>",
+  "author": "cuilibao <cuilibao123@gmail.com>",
   "license": "MIT",
   "repository": {
-    "url": "https://github.com/nieyuyao/simple-ime.git"
+    "url": "https://github.com/iceRainCui/web-ime"
   },
   "keywords": [
     "ime",
