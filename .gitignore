@@ -1,0 +1,7 @@
+temp
+dist
+node_modules
+wasm
+.vscode
+.DS_Store
+*.tmp
